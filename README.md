@@ -6,7 +6,7 @@ Je suis en bachelor administration systèmes et réseaux au CESI, en alternance 
 
 | Projet | En deux mots |
 | --- | --- |
-| Strasbourg Mulhouse | Deux sites reliés en IPsec, 90 utilisateurs, 55 320 € HT prévus pour un plafond de 100 000 € |
+| Interconnexion entre deux sites | Strasbourg et Mulhouse reliés en IPsec, 90 utilisateurs, 30 180 € HT prévus pour un plafond de 100 000 € |
 | Centre de crise | Deux pare-feu pfSense, téléphonie Asterisk, messagerie et VPN pour la sécurité civile |
 | Inventaire GLPI | Le matériel de plusieurs clients dans un seul outil, sans mélanger leurs données |
 | Sauvegarde Proxmox | De quoi reconstruire le serveur de sauvegarde, avec un rapport à chaque passage |
