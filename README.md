@@ -1,4 +1,4 @@
-<img src="cardinal.png" alt="Cardinal. Walid Chahrour, administrateur systèmes et réseaux" width="100%">
+<img src="krdinvl.png" alt="Krdinvl. Walid Chahrour, administrateur systèmes et réseaux" width="100%">
 
 Je suis en bachelor administration systèmes et réseaux au CESI, en alternance chez un prestataire informatique. Avant ça, un BTS SIO et deux ans d'alternance à l'Office national des forêts.
 
