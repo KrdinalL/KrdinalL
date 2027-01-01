@@ -11,7 +11,7 @@ Je suis en bachelor administration systèmes et réseaux au CESI, en alternance 
 | Inventaire GLPI | Le matériel de plusieurs clients dans un seul outil, sans mélanger leurs données |
 | Sauvegarde Proxmox | De quoi reconstruire le serveur de sauvegarde, avec un rapport à chaque passage |
 
-Les détails, les choix et ce qui reste à prouver sont dans mon [portfolio](https://github.com/KrdinalL/portfolio).
+Les détails, les choix et ce qui reste à prouver sont dans mon [portfolio](https://github.com/Krdinvl/portfolio).
 
 ### En ce moment
 
